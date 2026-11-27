@@ -4,7 +4,7 @@ A simple Rock Paper Scissors game built using HTML, CSS, and JavaScript.
 
 
 ### Live Demo
-[Play the Game](https://github.com/Tesema-dev/Rock-scissor-papper.git)
+[Play the Game](https://tesema-dev.github.io/Rock-scissor-papper/)
 
 ### Features
 - Play against the computer
